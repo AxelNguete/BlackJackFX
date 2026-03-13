@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" spacing="10.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="levi.blackjackfx.controller.MainController">
+  <padding>
+    <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+  </padding>
+   <Label fx:id="punti" />
+   <Label fx:id="banco" />
+   <HBox fx:id="bancoH" alignment="CENTER" prefHeight="200.0" prefWidth="200.0" />
+   <Label fx:id="mano" />
+   <HBox fx:id="player" alignment="TOP_CENTER" prefHeight="100.0" prefWidth="200.0" />
+   <Label fx:id="messaggio" />
+   <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="20.0">
+      <children>
+         <Button fx:id="NewBtn" mnemonicParsing="false" onAction="#onNewClick" text="New">
+            <font>
+               <Font name="System Bold" size="12.0" />
+            </font>
+            <cursor>
+               <Cursor fx:constant="HAND" />
+            </cursor></Button>
+         <Button fx:id="HitBtn" layoutX="10.0" layoutY="10.0" mnemonicParsing="false" onAction="#onHitClick" text="Hit">
+            <font>
+               <Font name="System Bold" size="12.0" />
+            </font>
+            <cursor>
+               <Cursor fx:constant="HAND" />
+            </cursor></Button>
+         <Button fx:id="StandBtn" layoutX="62.0" layoutY="10.0" mnemonicParsing="false" onAction="#onStandClick" text="Stand">
+            <font>
+               <Font name="System Bold" size="12.0" />
+            </font>
+            <cursor>
+               <Cursor fx:constant="HAND" />
+            </cursor></Button>
+      </children>
+   </HBox>
+</VBox>
